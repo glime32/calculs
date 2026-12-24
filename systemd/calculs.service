@@ -1,0 +1,9 @@
+[Unit]
+Description=File et avancement des calculs longs (s'arrête seul quand il n'y en a plus)
+
+[Service]
+ExecStart=%h/.local/bin/calcul tourner
+Nice=5
+
+[Install]
+WantedBy=default.target

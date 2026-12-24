@@ -1,0 +1,8 @@
+[Unit]
+Description=Calculs demandés pendant que le PC fixe était éteint
+
+[Path]
+PathChanged=%h/.local/state/calculs/a-venir
+
+[Install]
+WantedBy=default.target
