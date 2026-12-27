@@ -20,6 +20,8 @@ Sur le portable, une ligne `utilisateur@machine` dans `~/.config/calculs/hotes` 
 
 ## Installer
 
+**Télécharger :** [dernière version](https://github.com/glime32/calculs/releases/latest), déjà compilé pour Linux x86-64.
+
 ```sh
 git clone https://github.com/glime32/calculs
 cd calculs

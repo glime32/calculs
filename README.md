@@ -20,6 +20,8 @@ On the laptop, put one `user@host` per line in `~/.config/calculs/hotes` (SSH ke
 
 ## Install
 
+**Download:** [latest release](https://github.com/glime32/calculs/releases/latest), built for Linux x86-64.
+
 ```sh
 git clone https://github.com/glime32/calculs
 cd calculs
